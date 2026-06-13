@@ -21,7 +21,7 @@ export const loginUser = async (email, password) => {
 // Register - calls POST /api/auth/register
 // Body: { name, email, password } -> Response: { message: "User registered successfully" }
 export const registerUser = async (name, email, password) => {
-  const response = await api.post('/auth/register', { name, email, password });
+  const response = await api.post('/auth/register', { username: name, email, password });
   return response.data;
 };
 
